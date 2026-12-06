@@ -2,6 +2,13 @@
 
 Explorations are separate, chronologically documented inquiries, not progressive revisions of one theory. Existing v1/v1.1 labels below remain as historical version names for the original exploration and its notation audit.
 
+## Exploration 03 — Human–HMHI Virtual Research Institute (2026-12-06)
+
+- Added `IBC_v3.md` as an independent historical snapshot of the proposed research organization.
+- Recorded horizontal creative exploration, vertical specialized investigation, coordination and verification.
+- Distinguished conceptual proposal from operational deployment and empirical validation.
+- Preserved earlier explorations and notation audit unchanged.
+
 ## Exploration naming update (2026-10-26)
 
 - Display titles adopted: **Exploration 01 — Intelligent Beings: Competition and Coordination** and **Exploration 02 — The Multidimensional Evolution of Intelligence**.
