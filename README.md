@@ -44,6 +44,8 @@ The term is not treated as final.
 
 ## What this repository contains
 
+- [IBC_v3.md](IBC_v3.md) — **Exploration 03: The Human–HMHI Virtual Research Institute** (2026-12-06), a conceptual organizational milestone
+
 - [IBC_v2.md](IBC_v2.md) — **Exploration 02: The Multidimensional Evolution of Intelligence** (2026-10-26), a separate inquiry, not a revision of Exploration 01
 
 - [IBC_framework.md](IBC_framework.md) — current working framework, v1.1 notation revision
@@ -80,7 +82,7 @@ The process itself is part of the project.
 
 ## Status
 
-**Explorations 01 and 02 are published separately.** The v1.1 notation revision is an editorial/epistemic audit of Exploration 01, not a replacement of it.
+**Explorations 01, 02 and 03 are published separately.** Exploration 03 proposes a virtual research institute; it does not claim an operational deployment. The v1.1 notation revision is an editorial/epistemic audit of Exploration 01, not a replacement of it.
 
 Notation is labeled **definition (D)**, **metaphor (M)**, **hypothesis (H)**, **measurable-model candidate (MM candidate)** or **open placeholder (O)**. No empirical model in this repository is presented as validated. The equations are thinking tools, not established natural laws. Workflow arrows do not establish causation; conceptual lists do not imply additivity.
 
