@@ -89,3 +89,8 @@ Notation is labeled **definition (D)**, **metaphor (M)**, **hypothesis (H)**, **
 X-IB is introduced only as an explicitly hypothetical scenario extension. It is not a detected being or guaranteed future stage.
 
 Everything here remains open to revision.
+
+
+## Shared thinking history
+
+[Line — Curve — Zero: human–HMHI thinking history](https://github.com/Universe2026-lab/math-for-thinking/blob/main/history/2026-12-09-line-curve-zero.md) is maintained in Math for Thinking as the primary historical record and mathematical thinking tool. IBC explores its implications for coordination and collaborative intelligence.
