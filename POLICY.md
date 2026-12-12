@@ -2,7 +2,9 @@
 
 ## Foundational Policy on Compliance, Intellectual Property, and Open Science
 
-Version: 1.0 — Adopted Policy Date: December 11, 2026 Status: Reviewed and approved by Human
+**Version:** 1.0 — Adopted Policy  
+**Date:** December 11, 2026  
+**Status:** Reviewed and approved by Human
 
 Applicable platforms:
 
@@ -254,7 +256,10 @@ Share knowledge responsibly without compromising the rights of those who make it
 
 ## Our Shared Principles
 
-Freedom to explore. Rigor to verify. Responsibility to protect. Coordination to discover.
+Freedom to explore.  
+Rigor to verify.  
+Responsibility to protect.  
+Coordination to discover.
 
 ## Development and Review Record
 
@@ -268,4 +273,8 @@ This policy was developed through human-mediated collaborative discussions invol
 
 The policy represents an independent research governance initiative and does not constitute an official statement, legal opinion, or authorization from any AI provider.
 
-Human review: Completed ChatGPT draft preparation: Completed Claude final review: Completed Gemini final review: Completed Final adoption: Completed
+- Human review: Completed
+- ChatGPT draft preparation: Completed
+- Claude final review: Completed
+- Gemini final review: Completed
+- Final adoption: Completed
